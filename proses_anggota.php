@@ -1,6 +1,6 @@
 <?php
 // proses_anggota.php - Validasi dan penyimpanan anggota ke database db_perpustakaan
-
+require_once 'auth.php';
 if ($_SERVER["REQUEST_METHOD"] !== "POST") {
     header("Location: form_anggota.php");
     exit;
